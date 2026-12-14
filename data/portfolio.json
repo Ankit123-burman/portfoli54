@@ -1,0 +1,129 @@
+{
+  "name": "Parveen Kumar",
+  "headlinePrimary": "BIM",
+  "headlineSecondary": "PROFESSIONAL",
+  "bio": "BIM Professional and Consultant with 15+ years of experience across architecture, interiors, and structures. I lead multidisciplinary teams and deliver international hospitality, healthcare, commercial, residential, hotel tower, and retail projects from SD through IFC.",
+  "profileImage": "/uploads/parveen-kumar-profile.jpeg",
+  "resumeUrl": "/uploads/parveen-kumar-cv.pdf",
+  "phone": "+91 8802580076",
+  "location": "Delhi, India",
+  "languages": ["English", "Hindi"],
+  "socials": {
+    "instagram": "",
+    "github": "",
+    "linkedin": "https://www.linkedin.com/in/parveenkumar-7a446116b",
+    "email": "pkpkkashyap26@gmail.com"
+  },
+  "stats": [
+    { "value": "15+", "label": "YEARS OF EXPERIENCE" },
+    { "value": "10+", "label": "YEARS IN BIM" },
+    { "value": "20+", "label": "TEAM MEMBERS LED" }
+  ],
+  "experiences": [
+    {
+      "id": "helios-online-studio",
+      "company": "Helios Online Studio",
+      "role": "Consultant (Studio Manager)",
+      "period": "Dec 2025 - Present",
+      "description": "Lead a hybrid Kolkata/Noida studio of 20+ members, overseeing work allocation, QA/QC, training, timesheets, and production support.\nDeliver Middle East SD, DD, CD, and IFC packages; establish BEP standards and templates; plan resources; prepare estimates; manage scope and RFIs; and conduct ACC walkthroughs, version comparisons, clash detection, and workset reviews."
+    },
+    {
+      "id": "artcube-studio",
+      "company": "Artcube Studio, Delhi",
+      "role": "Studio Manager (BIM)",
+      "period": "Apr 2023 - Dec 2025",
+      "description": "Built the studio's Revit setup, including templates, libraries, workflows, and automation. Led 15+ members delivering hospitality projects through SD, DD, CD, and IFC while managing training, model reviews, estimates, progress tracking, and coordination with lighting consultants."
+    },
+    {
+      "id": "skets-team-leader",
+      "company": "Skets Studio, Delhi",
+      "role": "Team Leader",
+      "period": "Jul 2019 - Apr 2023",
+      "description": "Led 10+ team members on US and Middle East hospitality projects from SD through DD and CD using Revit and BIM 360. Set BEP project standards, assigned and reviewed work, trained the team, resolved production issues, tracked timesheets, and planned on-time quality submissions."
+    },
+    {
+      "id": "vmd-technologies",
+      "company": "VMD Technologies, Gurugram",
+      "role": "Senior Architect",
+      "period": "Apr 2019 - Jul 2019",
+      "description": "Led renovation projects using point-cloud, existing, and proposed models with a 2-3 member team. Assigned tasks, reviewed work, resolved modeling issues, and provided Revit and BIM support."
+    },
+    {
+      "id": "aec-associates",
+      "company": "The AEC Associates, Noida",
+      "role": "BIM Architect",
+      "period": "Apr 2018 - Apr 2019",
+      "description": "Handled Revit modeling through drawing production for architectural, structural, and point-cloud renovation projects, including parametric families and model updates. Delivered BIM/CAD packages for Dash Design Hotel and CTC Hotel and guided 2-3 team members."
+    },
+    {
+      "id": "skets-intermediate-architect",
+      "company": "Skets Studio, Delhi",
+      "role": "Intermediate Architect",
+      "period": "Oct 2016 - Apr 2018",
+      "description": "Managed Starbucks, T-Mobile, and KFC retail projects in Revit and AutoCAD. Built complete Revit models from existing documents, updated existing and proposed designs, handled phasing and demolition workflows, and created parametric families."
+    },
+    {
+      "id": "swati-structure-solutions",
+      "company": "Swati Structure Solutions, Delhi",
+      "role": "CAD Designer",
+      "period": "May 2012 - Oct 2016",
+      "description": "Produced coordinated architecture and structure drawings for RCC buildings, STPs, water structures, and steel trusses. Updated architectural drawings to reflect structural changes and coordinated with consultants and project teams."
+    },
+    {
+      "id": "munish-verma-associates",
+      "company": "Munish Verma Associates, Delhi",
+      "role": "Junior Architect",
+      "period": "Jan 2011 - May 2012",
+      "description": "Prepared building plans, submission sets, working drawings, interior and exterior details, and furniture drawings. Supervised renovation sites and prepared demolition and proposed plans from existing layouts."
+    }
+  ],
+  "education": [
+    { "id": "btech-gitam", "qualification": "B.Tech (Ongoing)", "institution": "Ganga Institute of Technology & Management (GITAM)", "period": "Admitted 2023" },
+    { "id": "civil-diploma", "qualification": "Diploma in Civil Engineering", "institution": "Aryabhat Polytechnic, Delhi", "period": "2011 - 2015" },
+    { "id": "bcom-du", "qualification": "Bachelor of Commerce", "institution": "School of Open Learning, University of Delhi", "period": "2011 - 2014" },
+    { "id": "interior-decoration", "qualification": "Certificate in Interior Decoration (NCVT)", "institution": "Sir C. V. Raman ITI, Delhi", "period": "2009 - 2010" },
+    { "id": "higher-secondary", "qualification": "Higher Secondary (12th)", "institution": "Shaheed Bhagat Singh School, Haryana", "period": "2008 - 2009" },
+    { "id": "secondary", "qualification": "Secondary (10th)", "institution": "Jai Bharat Sr. Sec. School, Haryana", "period": "2006 - 2007" }
+  ],
+  "skills": [
+    "Autodesk Revit",
+    "Navisworks",
+    "AutoCAD",
+    "Autodesk Construction Cloud",
+    "BIM 360",
+    "Bluebeam Revu",
+    "ReCap (Point Cloud)",
+    "SketchUp",
+    "Enscape",
+    "Photoshop",
+    "Microsoft Office",
+    "BIM Execution Plans",
+    "LOD / LOIN",
+    "COBie",
+    "Clash Detection",
+    "QA / QC"
+  ],
+  "projects": [
+    {
+      "id": "hospitality-hotels",
+      "title": "Hospitality & Hotel Towers",
+      "description": "International hotel and hospitality delivery for US and Middle East clients across SD, DD, CD, and IFC stages, with BIM 360 coordination and BEP compliance.",
+      "url": "",
+      "image": ""
+    },
+    {
+      "id": "commercial-healthcare-residential",
+      "title": "Commercial, Healthcare & Residential",
+      "description": "Architecture, interior, and structural BIM workflows covering model setup, documentation, QA/QC, estimates, resource planning, clash detection, and multidisciplinary coordination.",
+      "url": "",
+      "image": ""
+    },
+    {
+      "id": "retail-renovation",
+      "title": "Retail & Renovation",
+      "description": "Retail programs for Starbucks, T-Mobile, and KFC, plus point-cloud renovation projects with phasing, demolition, existing/proposed modeling, and parametric families.",
+      "url": "",
+      "image": ""
+    }
+  ]
+}

@@ -32,6 +32,11 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# Runtime admin uploads are intentionally not committed.
+/public/uploads/*
+!/public/uploads/.gitkeep
 
 # vercel
 .vercel

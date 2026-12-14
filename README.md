@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dynamic portfolio
+
+This Next.js portfolio includes a contact form and a password-protected admin dashboard for profile content, skills, experience, and projects.
 
 ## Getting Started
 
@@ -15,6 +17,18 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Configuration
+
+Copy `.env.example` to `.env.local` and set:
+
+- `ADMIN_PASSWORD`: password used at `/admin`
+- `ADMIN_SESSION_SECRET`: a random string of at least 32 characters
+- `RESEND_API_KEY`: API key used to email contact submissions
+- `CONTACT_TO_EMAIL`: inbox that receives contact submissions
+- `CONTACT_FROM_EMAIL`: sender on a domain verified in Resend
+
+Portfolio content is stored in `data/portfolio.json`; uploaded images are written to `public/uploads`. This is persistent on a normal Node server with a writable disk. Serverless hosts with ephemeral/read-only filesystems require replacing `lib/portfolio-store.ts` and the upload route with a persistent database/object store.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
